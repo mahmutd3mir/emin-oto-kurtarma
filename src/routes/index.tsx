@@ -1,24 +1,374 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import img1 from "@/assets/cekici-1.jpg.asset.json";
+import img2 from "@/assets/cekici-2.jpg.asset.json";
+import img3 from "@/assets/cekici-3.jpg.asset.json";
+import img4 from "@/assets/cekici-4.jpg.asset.json";
+import img5 from "@/assets/cekici-5.jpg.asset.json";
+import img6 from "@/assets/cekici-6.jpg.asset.json";
+import img7 from "@/assets/cekici-7.jpg.asset.json";
+import img8 from "@/assets/cekici-8.jpg.asset.json";
+import img9 from "@/assets/cekici-9.jpg.asset.json";
+import img10 from "@/assets/cekici-10.jpg.asset.json";
+
+const PHONE_DISPLAY = "0530 432 48 61";
+const PHONE_TEL = "tel:+905304324861";
+const WHATSAPP =
+  "https://wa.me/905304324861?text=Merhaba%2C%20%C3%A7ekici%20hizmeti%20i%C3%A7in%20yard%C4%B1ma%20ihtiyac%C4%B1m%20var.";
+
+const TITLE = "Batman Çekici | Emin Oto Kurtarma — 7/24 Oto Kurtarma";
+const DESCRIPTION =
+  "Batman çekici ve oto kurtarma hizmeti. Şehir içi ve şehirler arası araç çekme, 7/24 acil yol yardım. Hemen ara: 0530 432 48 61.";
+
+const gallery = [
+  { src: img1.url, alt: "Emin Oto Kurtarma çekicisi gün batımında araç taşıyor" },
+  { src: img2.url, alt: "Batman çevre yolunda çekici ile araç kurtarma" },
+  { src: img3.url, alt: "Kar altında Batman oto kurtarma hizmeti" },
+  { src: img4.url, alt: "Çekici üzerinde 4x4 pick-up aracın taşınması" },
+  { src: img5.url, alt: "Sanayi bölgesinde çekici ile otomobil teslimi" },
+  { src: img6.url, alt: "Kar fırtınasında şehirler arası araç nakliyesi" },
+  { src: img7.url, alt: "Kazalı otomobilin çekici ile taşınması" },
+  { src: img8.url, alt: "Emin Oto Kurtarma çekicisi hafif ticari araç taşıyor" },
+  { src: img9.url, alt: "Minibüsün çekici ile oto servise nakli" },
+  { src: img10.url, alt: "Yeni model SUV aracın güvenli çekici transferi" },
+];
+
 export const Route = createFileRoute("/")({
   component: Index,
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      {
+        name: "keywords",
+        content:
+          "batman çekici, batman oto kurtarma, batman yol yardım, şehirler arası çekici batman, 7/24 çekici, oto kurtarma batman",
+      },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { property: "og:locale", content: "tr_TR" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESCRIPTION },
+      { name: "geo.region", content: "TR-72" },
+      { name: "geo.placename", content: "Batman" },
+    ],
+    links: [{ rel: "canonical", href: "/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "AutoWrecker",
+          name: "Emin Oto Kurtarma",
+          description: DESCRIPTION,
+          telephone: "+90 530 432 48 61",
+          image: gallery[0]?.src,
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Batman",
+            addressRegion: "Batman",
+            addressCountry: "TR",
+          },
+          areaServed: [
+            { "@type": "City", name: "Batman" },
+            { "@type": "City", name: "Kozluk" },
+            { "@type": "City", name: "Beşiri" },
+            { "@type": "City", name: "Gercüş" },
+            { "@type": "City", name: "Hasankeyf" },
+            { "@type": "City", name: "Sason" },
+            { "@type": "Country", name: "Türkiye" },
+          ],
+          openingHoursSpecification: {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday",
+            ],
+            opens: "00:00",
+            closes: "23:59",
+          },
+          priceRange: "₺₺",
+        }),
+      },
+    ],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-asphalt font-sans text-zinc-200">
+      <div className="hazard-stripe h-2 w-full" />
+
+      <header className="border-b border-zinc-800/60 bg-zinc-950/50 py-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-6 sm:flex-row sm:justify-between">
+          <div className="text-center sm:text-left">
+            <h1 className="font-display text-4xl leading-none font-semibold tracking-tighter text-zinc-100 uppercase sm:text-3xl">
+              Emin Oto Kurtarma
+            </h1>
+            <p className="font-display mt-1 text-sm font-medium tracking-widest text-safety">
+              BATMAN 7/24 ÇEKİCİ &amp; YOL YARDIM
+            </p>
+          </div>
+          <a href={PHONE_TEL} className="group flex items-center gap-3" aria-label="Telefonla ara">
+            <span className="font-display text-3xl font-bold tabular-nums text-safety transition-colors group-hover:text-zinc-100 sm:text-4xl">
+              {PHONE_DISPLAY}
+            </span>
+          </a>
+        </div>
+      </header>
+
+      <section className="relative overflow-hidden py-16 sm:py-24">
+        <div className="relative z-10 mx-auto max-w-7xl px-6">
+          <div className="max-w-[56ch] sm:max-w-[48ch]">
+            <h2 className="font-display text-6xl leading-none font-bold text-zinc-100 uppercase sm:text-7xl lg:text-8xl">
+              Yolda mı Kaldınız? <br />
+              <span className="text-safety">Biz Buradayız.</span>
+            </h2>
+            <p className="mt-8 leading-relaxed text-zinc-400">
+              Batman ve çevresinde profesyonel çekici ve yol yardım hizmeti. Şehir içi ve şehir dışı
+              tüm araç transferleriniz için 7 gün 24 saat kesintisiz güvenilir çözüm.
+            </p>
+            <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+              <a
+                href={PHONE_TEL}
+                className="font-display flex items-center justify-center gap-3 bg-safety px-8 py-4 text-lg font-bold text-asphalt ring-2 ring-safety ring-offset-4 ring-offset-asphalt transition-colors hover:bg-zinc-100 hover:ring-zinc-100"
+              >
+                <span className="beacon-pulse size-4 rounded-full bg-asphalt" />
+                HEMEN ARA
+              </a>
+              <a
+                href={WHATSAPP}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-display flex items-center justify-center border-2 border-zinc-700 px-8 py-4 text-lg font-bold text-zinc-200 transition-colors hover:bg-zinc-800"
+              >
+                WHATSAPP DESTEK
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="font-display pointer-events-none absolute top-1/2 -right-20 -translate-y-1/2 text-[20vw] font-bold text-zinc-800/10 uppercase select-none"
+        >
+          Batman
+        </div>
+      </section>
+
+      <section id="hizmetler" className="bg-zinc-900/30 py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid grid-cols-1 gap-1 md:grid-cols-3">
+            <article className="flex flex-col justify-between bg-zinc-950 p-8">
+              <span className="font-display text-4xl text-safety">01</span>
+              <div>
+                <h3 className="font-display mt-6 text-2xl font-semibold text-zinc-100 uppercase">
+                  Şehir İçi Çekici
+                </h3>
+                <p className="mt-4 max-w-[40ch] text-sm leading-relaxed text-zinc-400">
+                  Batman merkez, Kozluk, Beşiri, Gercüş, Hasankeyf ve Sason'da en hızlı sürede
+                  yanınızdayız. Kayar platformlu çekicimizle güvenli taşıma.
+                </p>
+              </div>
+            </article>
+
+            <article className="flex flex-col justify-between bg-safety p-8">
+              <span className="font-display text-4xl text-asphalt">02</span>
+              <div>
+                <h3 className="font-display mt-6 text-2xl font-semibold text-asphalt uppercase">
+                  Şehirler Arası
+                </h3>
+                <p className="mt-4 max-w-[40ch] text-sm leading-relaxed font-medium text-zinc-900">
+                  Türkiye'nin her yerine uygun fiyatlarla araç nakliyesi. Arızalı ve kazalı
+                  araçlarınız için güvenli uzun yol taşımacılığı.
+                </p>
+              </div>
+            </article>
+
+            <article className="flex flex-col justify-between bg-zinc-950 p-8">
+              <span className="font-display text-4xl text-safety">03</span>
+              <div>
+                <h3 className="font-display mt-6 text-2xl font-semibold text-zinc-100 uppercase">
+                  Acil Yol Yardım
+                </h3>
+                <p className="mt-4 max-w-[40ch] text-sm leading-relaxed text-zinc-400">
+                  Lastik değişimi, akü takviyesi ve yolda kalma durumlarında yerinde müdahale.
+                  Gece gündüz, kar kış demeden hizmetinizdeyiz.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="hakkimizda" className="py-20">
+        <div className="mx-auto grid max-w-7xl gap-12 px-6 md:grid-cols-[1.1fr_1fr] md:items-center">
+          <div>
+            <h2 className="font-display text-4xl font-semibold text-zinc-100 uppercase sm:text-5xl">
+              Batman'ın <span className="text-safety">Emin</span> Çekicisi
+            </h2>
+            <div className="mt-6 space-y-4 leading-relaxed text-zinc-400">
+              <p>
+                Emin Oto Kurtarma, Batman merkezli bir aile işletmesidir. Kendi çekicimiz ve kendi
+                şoförümüzle çalışıyoruz; aracınızı teslim aldığımız andan bıraktığımız ana kadar
+                sorumluluk bizdedir.
+              </p>
+              <p>
+                Kaza, arıza, akü, lastik ya da vinçle kurtarma gerektiren durumlarda tek bir telefonla
+                yanınızdayız. Otomobil, hafif ticari araç, minibüs ve 4x4 pick-up dahil geniş bir araç
+                yelpazesini taşıyoruz.
+              </p>
+              <p>
+                Yaz sıcağında da kar fırtınasında da yola çıkıyoruz. Fiyatı önceden net söylüyor,
+                sürpriz ücret çıkarmıyoruz.
+              </p>
+            </div>
+            <dl className="mt-10 grid grid-cols-3 gap-1 border-t border-zinc-800 pt-8">
+              <div>
+                <dt className="text-xs tracking-widest text-zinc-500 uppercase">Hizmet</dt>
+                <dd className="font-display text-3xl text-safety">7/24</dd>
+              </div>
+              <div>
+                <dt className="text-xs tracking-widest text-zinc-500 uppercase">Kapsam</dt>
+                <dd className="font-display text-3xl text-safety">81 İl</dd>
+              </div>
+              <div>
+                <dt className="text-xs tracking-widest text-zinc-500 uppercase">Merkez</dt>
+                <dd className="font-display text-3xl text-safety">Batman</dd>
+              </div>
+            </dl>
+          </div>
+          <figure className="overflow-hidden">
+            <img
+              src={gallery[1]?.src}
+              alt="Emin Oto Kurtarma çekicisi Batman çevre yolunda araç taşıyor"
+              loading="lazy"
+              className="aspect-[3/4] w-full object-cover"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section id="galeri" className="py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-12 flex items-end justify-between">
+            <h2 className="font-display text-4xl font-semibold text-zinc-100 uppercase">
+              Gerçek İşler, Gerçek Çözümler
+            </h2>
+            <div className="mx-8 hidden h-px flex-1 bg-zinc-800 sm:block" />
+          </div>
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            {gallery.map((photo) => (
+              <img
+                key={photo.src}
+                src={photo.src}
+                alt={photo.alt}
+                loading="lazy"
+                className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:-translate-y-1"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="iletisim" className="bg-zinc-900/30 py-20">
+        <div className="mx-auto max-w-7xl px-6 text-center">
+          <h2 className="font-display text-5xl font-bold text-zinc-100 uppercase sm:text-6xl">
+            Aracınız Yolda mı Kaldı?
+          </h2>
+          <p className="mx-auto mt-6 max-w-[52ch] text-zinc-400">
+            Hemen arayın ya da WhatsApp'tan konumunuzu gönderin. En kısa sürede yanınızda olalım.
+          </p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a
+              href={PHONE_TEL}
+              className="font-display bg-safety px-10 py-5 text-3xl font-bold tabular-nums text-asphalt transition-colors hover:bg-zinc-100"
+            >
+              {PHONE_DISPLAY}
+            </a>
+            <a
+              href={WHATSAPP}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-display border-2 border-zinc-700 px-10 py-5 text-3xl font-bold text-zinc-200 transition-colors hover:bg-zinc-800"
+            >
+              WHATSAPP
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-2 border-t border-zinc-800 bg-asphalt/90 p-4 backdrop-blur-md sm:hidden">
+        <a
+          href={PHONE_TEL}
+          className="font-display flex flex-1 items-center justify-center bg-safety py-3 text-center font-bold text-asphalt"
+        >
+          ŞİMDİ ARA
+        </a>
+        <a
+          href={WHATSAPP}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-display flex-1 border border-zinc-700 py-3 text-center font-bold text-zinc-100"
+        >
+          WHATSAPP
+        </a>
+      </div>
+
+      <footer className="bg-zinc-950 py-16 pb-28 sm:pb-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="flex flex-col items-start justify-between gap-12 md:flex-row">
+            <div className="max-w-[40ch]">
+              <h3 className="font-display text-2xl font-semibold text-zinc-100 uppercase">
+                Emin Oto Kurtarma
+              </h3>
+              <p className="mt-4 text-sm text-zinc-500">
+                Batman merkezli işletmemizle yılların verdiği tecrübeyle araçlarınızı güvenle
+                taşıyoruz. İster kaza, ister arıza; biz her an yanınızdayız.
+              </p>
+            </div>
+            <div>
+              <span className="text-xs font-bold tracking-widest text-zinc-600 uppercase">
+                Hizmet Bölgeleri
+              </span>
+              <ul className="mt-4 space-y-1 text-sm text-zinc-400">
+                <li>Batman Merkez Çekici</li>
+                <li>Kozluk · Beşiri · Gercüş</li>
+                <li>Hasankeyf · Sason</li>
+                <li>Şehirler Arası Araç Nakliyesi</li>
+              </ul>
+            </div>
+            <div className="flex flex-col gap-4">
+              <span className="text-xs font-bold tracking-widest text-zinc-600 uppercase">
+                İletişim Bilgileri
+              </span>
+              <address className="not-italic">
+                <p className="text-zinc-300">Batman, Türkiye</p>
+                <a
+                  href={PHONE_TEL}
+                  className="font-display mt-2 block text-lg text-safety hover:text-zinc-100"
+                >
+                  {PHONE_DISPLAY}
+                </a>
+              </address>
+            </div>
+          </div>
+          <div className="mt-16 flex items-center justify-between border-t border-zinc-900 pt-8">
+            <p className="text-[10px] tracking-tighter text-zinc-600 uppercase">
+              © {new Date().getFullYear()} EMİN OTO KURTARMA — BATMAN ÇEKİCİ &amp; YOL YARDIM
+            </p>
+            <div className="hazard-stripe h-1 w-24" />
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
