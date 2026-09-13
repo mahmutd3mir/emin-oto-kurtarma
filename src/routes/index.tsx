@@ -184,6 +184,14 @@ function Index() {
 
       <section id="hizmetler" className="bg-zinc-900/30 py-20">
         <div className="mx-auto max-w-7xl px-6">
+          <h2 className="font-display mb-4 text-4xl font-semibold text-zinc-100 uppercase sm:text-5xl">
+            Batman <span className="text-safety">Çekici</span> Hizmetlerimiz
+          </h2>
+          <p className="mb-12 max-w-[64ch] text-zinc-400">
+            Batman oto kurtarma ve yol yardım denince akla gelen Emin Oto Kurtarma; şehir içi
+            çekici, şehirler arası araç taşıma ve 7/24 acil yol yardım hizmetlerini kendi aracı ve
+            şoförüyle sunar. Fiyatı telefonda net söyler, sürpriz ücret çıkarmaz.
+          </p>
           <div className="grid grid-cols-1 gap-1 md:grid-cols-3">
             <article className="flex flex-col justify-between bg-zinc-950 p-8">
               <span className="font-display text-4xl text-safety">01</span>
@@ -193,7 +201,9 @@ function Index() {
                 </h3>
                 <p className="mt-4 max-w-[40ch] text-sm leading-relaxed text-zinc-400">
                   Batman merkez, Kozluk, Beşiri, Gercüş, Hasankeyf ve Sason'da en hızlı sürede
-                  yanınızdayız. Kayar platformlu çekicimizle güvenli taşıma.
+                  yanınızdayız. Batman çekici hizmetimizle arıza, kaza ve park sorunlarında
+                  aracınızı kayar platformlu çekicimizle güvenle taşır, istediğiniz servise teslim
+                  ederiz.
                 </p>
               </div>
             </article>
@@ -205,8 +215,9 @@ function Index() {
                   Şehirler Arası
                 </h3>
                 <p className="mt-4 max-w-[40ch] text-sm leading-relaxed font-medium text-zinc-900">
-                  Türkiye'nin her yerine uygun fiyatlarla araç nakliyesi. Arızalı ve kazalı
-                  araçlarınız için güvenli uzun yol taşımacılığı.
+                  Batman'dan Diyarbakır, Siirt, Mardin, Bitlis ve Türkiye'nin 81 iline uygun
+                  fiyatlarla araç nakliyesi. Arızalı, kazalı veya yeni aldığınız araçlarınız için
+                  güvenli şehirler arası çekici ve uzun yol taşımacılığı.
                 </p>
               </div>
             </article>
@@ -218,8 +229,9 @@ function Index() {
                   Acil Yol Yardım
                 </h3>
                 <p className="mt-4 max-w-[40ch] text-sm leading-relaxed text-zinc-400">
-                  Lastik değişimi, akü takviyesi ve yolda kalma durumlarında yerinde müdahale.
-                  Gece gündüz, kar kış demeden hizmetinizdeyiz.
+                  Batman ve çevresinde 7/24 yol yardım: lastik değişimi, akü takviyesi, yakıt
+                  bitmesi ve yolda kalma durumlarında yerinde müdahale. Gece gündüz, kar kış
+                  demeden bir telefon uzağınızdayız.
                 </p>
               </div>
             </article>
