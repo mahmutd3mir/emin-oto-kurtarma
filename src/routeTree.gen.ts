@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as SehirDisiCekiciRouteImport } from './routes/sehir-disi-cekici'
+import { Route as SehirIciCekiciRouteImport } from './routes/sehir-ici-cekici'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SehirDisiCekiciRoute = SehirDisiCekiciRouteImport.update({
+  id: '/sehir-disi-cekici',
+  path: '/sehir-disi-cekici',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SehirIciCekiciRoute = SehirIciCekiciRouteImport.update({
+  id: '/sehir-ici-cekici',
+  path: '/sehir-ici-cekici',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/sehir-disi-cekici': typeof SehirDisiCekiciRoute
+  '/sehir-ici-cekici': typeof SehirIciCekiciRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/sehir-disi-cekici': typeof SehirDisiCekiciRoute
+  '/sehir-ici-cekici': typeof SehirIciCekiciRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/sehir-disi-cekici': typeof SehirDisiCekiciRoute
+  '/sehir-ici-cekici': typeof SehirIciCekiciRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/sehir-disi-cekici' | '/sehir-ici-cekici'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/sehir-disi-cekici' | '/sehir-ici-cekici'
+  id: '__root__' | '/' | '/sehir-disi-cekici' | '/sehir-ici-cekici'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  SehirDisiCekiciRoute: typeof SehirDisiCekiciRoute
+  SehirIciCekiciRoute: typeof SehirIciCekiciRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sehir-disi-cekici': {
+      id: '/sehir-disi-cekici'
+      path: '/sehir-disi-cekici'
+      fullPath: '/sehir-disi-cekici'
+      preLoaderRoute: typeof SehirDisiCekiciRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sehir-ici-cekici': {
+      id: '/sehir-ici-cekici'
+      path: '/sehir-ici-cekici'
+      fullPath: '/sehir-ici-cekici'
+      preLoaderRoute: typeof SehirIciCekiciRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  SehirDisiCekiciRoute: SehirDisiCekiciRoute,
+  SehirIciCekiciRoute: SehirIciCekiciRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
