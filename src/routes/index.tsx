@@ -40,6 +40,15 @@ const gallery = [
   { src: img8.url, alt: "Emin Oto Kurtarma çekicisi hafif ticari araç taşıyor" },
   { src: img9.url, alt: "Minibüsün çekici ile oto servise nakli" },
   { src: img10.url, alt: "Yeni model SUV aracın güvenli çekici transferi" },
+  { src: img11.url, alt: "Batman çevre yolunda 4x4 pick-up kurtarma" },
+  { src: img12.url, alt: "Kırmızı sedan aracın Batman sanayi sitesine taşınması" },
+  { src: img13.url, alt: "Hafif ticari kamyonetin çekici ile nakliyesi" },
+  { src: img14.url, alt: "Karlı havada Batman oto kurtarma hizmeti" },
+  { src: img15.url, alt: "Gece acil çekici hizmeti Batman merkez" },
+  { src: img16.url, alt: "Emin Oto Kurtarma çekicisi sedan araç taşıyor" },
+  { src: img17.url, alt: "Diyarbakır yolunda minibüs taşıma hizmeti" },
+  { src: img18.url, alt: "Yağmurlu havada pick-up kurtarma Batman" },
+  { src: img19.url, alt: "Hasarlı sedan aracın oto servise çekilmesi" },
 ];
 
 export const Route = createFileRoute("/")({
