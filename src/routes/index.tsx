@@ -10,6 +10,15 @@ import img7 from "@/assets/cekici-7.jpg.asset.json";
 import img8 from "@/assets/cekici-8.jpg.asset.json";
 import img9 from "@/assets/cekici-9.jpg.asset.json";
 import img10 from "@/assets/cekici-10.jpg.asset.json";
+import img11 from "@/assets/cekici-11.jpg.asset.json";
+import img12 from "@/assets/cekici-12.jpg.asset.json";
+import img13 from "@/assets/cekici-13.jpg.asset.json";
+import img14 from "@/assets/cekici-14.jpg.asset.json";
+import img15 from "@/assets/cekici-15.jpg.asset.json";
+import img16 from "@/assets/cekici-16.jpg.asset.json";
+import img17 from "@/assets/cekici-17.jpg.asset.json";
+import img18 from "@/assets/cekici-18.jpg.asset.json";
+import img19 from "@/assets/cekici-19.jpg.asset.json";
 
 const PHONE_DISPLAY = "0530 432 48 61";
 const PHONE_TEL = "tel:+905304324861";
