@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 
 import img1 from "@/assets/cekici-1.jpg.asset.json";
 import img2 from "@/assets/cekici-2.jpg.asset.json";
@@ -51,6 +51,38 @@ const gallery = [
   { src: img19.url, alt: "Hasarlı sedan aracın oto servise çekilmesi" },
 ];
 
+const faqs = [
+  {
+    question: "Batman’da gece oto çekici çağırabilir miyim?",
+    answer: "Emin Oto Kurtarma, Batman merkezli olarak haftanın her günü 7/24 hizmet veriyor.",
+  },
+  {
+    question: "Kozluk ve Sason’a çekici geliyor mu?",
+    answer:
+      "Evet, Batman merkezin yanı sıra Kozluk, Beşiri, Gercüş, Hasankeyf ve Sason’da hizmet veriyoruz.",
+  },
+  {
+    question: "Batman’dan başka şehre araç taşıyor musunuz?",
+    answer:
+      "Evet, şehirler arası araç taşıma hizmetimiz var. Alınacak ve teslim edilecek konumu telefonla paylaşarak bilgi alabilirsiniz.",
+  },
+  {
+    question: "Minibüs veya 4x4 için çekici çağırabilir miyim?",
+    answer:
+      "Evet, otomobil, hafif ticari araç, minibüs ve 4x4 araçlar için taşıma hizmeti sunuyoruz.",
+  },
+  {
+    question: "Aküm bitti ya da lastiğim patladı, yardımcı olur musunuz?",
+    answer:
+      "Evet, akü, lastik ve yakıt bitmesi durumlarında yardımcı oluyoruz. Arıza veya kaza nedeniyle yolda kaldığınızda da bizi arayabilirsiniz.",
+  },
+  {
+    question: "Batman’da çekici ücreti ne kadar?",
+    answer:
+      "Fiyatı öğrenmek için konumunuzu, aracınızı ve ihtiyacınızı telefonla paylaşabilirsiniz. Hizmet öncesinde ücreti telefonla netleştiriyoruz.",
+  },
+];
+
 export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
@@ -79,7 +111,7 @@ export const Route = createFileRoute("/")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "AutoWrecker",
+          "@type": ["LocalBusiness", "AutoWrecker"],
           name: "Emin Oto Kurtarma",
           description: DESCRIPTION,
           telephone: "+90 530 432 48 61",
@@ -116,6 +148,21 @@ export const Route = createFileRoute("/")({
           priceRange: "₺₺",
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: faq.answer,
+            },
+          })),
+        }),
+      },
     ],
   }),
 });
@@ -125,8 +172,9 @@ function Index() {
     <div className="min-h-screen bg-asphalt font-sans text-zinc-200">
       <div className="hazard-stripe h-2 w-full" />
 
-      <header className="border-b border-zinc-800/60 bg-zinc-950/50 py-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-6 sm:flex-row sm:justify-between">
+      <header className="border-b border-zinc-800/60 bg-zinc-950/50 py-6">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6">
+          <div className="flex flex-col items-center gap-5 sm:flex-row sm:justify-between">
           <div className="text-center sm:text-left">
             <h1 className="font-display text-4xl leading-none font-semibold tracking-tighter text-zinc-100 uppercase sm:text-3xl">
               Emin Oto Kurtarma
@@ -140,11 +188,24 @@ function Index() {
               {PHONE_DISPLAY}
             </span>
           </a>
+          </div>
+          <nav aria-label="Ana menü" className="border-t border-zinc-800/70 pt-4">
+            <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-sm font-semibold text-zinc-400 sm:justify-start">
+              <li><a href="#anasayfa" className="transition-colors hover:text-safety">Ana Sayfa</a></li>
+              <li><a href="#hizmetler" className="transition-colors hover:text-safety">Hizmetler</a></li>
+              <li><Link to="/sehir-ici-cekici" className="transition-colors hover:text-safety">Şehir İçi</Link></li>
+              <li><Link to="/sehir-disi-cekici" className="transition-colors hover:text-safety">Şehirler Arası</Link></li>
+              <li><a href="#hakkimizda" className="transition-colors hover:text-safety">Hakkımızda</a></li>
+              <li><a href="#galeri" className="transition-colors hover:text-safety">Galeri</a></li>
+              <li><a href="#sss" className="transition-colors hover:text-safety">SSS</a></li>
+              <li><a href="#iletisim" className="transition-colors hover:text-safety">İletişim</a></li>
+            </ul>
+          </nav>
         </div>
       </header>
 
-      <section className="relative overflow-hidden py-16 sm:py-24">
-        <div className="relative z-10 mx-auto max-w-7xl px-6">
+      <section id="anasayfa" className="relative overflow-hidden py-16 sm:py-20">
+        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="max-w-[56ch] sm:max-w-[48ch]">
             <h2 className="font-display text-6xl leading-none font-bold text-zinc-100 uppercase sm:text-7xl lg:text-8xl">
               Yolda mı Kaldınız? <br />
@@ -172,13 +233,19 @@ function Index() {
               </a>
             </div>
           </div>
-        </div>
-
-        <div
-          aria-hidden="true"
-          className="font-display pointer-events-none absolute top-1/2 -right-20 -translate-y-1/2 text-[20vw] font-bold text-zinc-800/10 uppercase select-none"
-        >
-          Batman
+          <figure className="relative min-h-[320px] overflow-hidden border-b-4 border-safety sm:min-h-[440px] lg:min-h-[560px]">
+            <img
+              src={gallery[0]?.src}
+              alt="Emin Oto Kurtarma çekicisi Batman'da araç taşıyor"
+              width={900}
+              height={1200}
+              fetchPriority="high"
+              className="absolute inset-0 size-full object-cover"
+            />
+            <figcaption className="font-display absolute right-0 bottom-0 bg-safety px-5 py-3 font-bold text-asphalt uppercase">
+              7/24 Batman
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -304,6 +371,34 @@ function Index() {
                 loading="lazy"
                 className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:-translate-y-1"
               />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="sss" className="bg-zinc-900/30 py-20">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[0.7fr_1.3fr]">
+          <div>
+            <p className="font-display text-sm font-semibold tracking-widest text-safety uppercase">
+              Merak Edilenler
+            </p>
+            <h2 className="font-display mt-3 text-4xl font-semibold text-zinc-100 uppercase sm:text-5xl">
+              Batman Çekici Sık Sorulan Sorular
+            </h2>
+            <p className="mt-5 max-w-[44ch] leading-relaxed text-zinc-400">
+              Hizmet bölgeleri, araç türleri, yol yardım ve ücretlendirme hakkında en çok sorulan
+              soruların kısa yanıtları.
+            </p>
+          </div>
+          <div className="divide-y divide-zinc-800 border-y border-zinc-800">
+            {faqs.map((faq, index) => (
+              <details key={faq.question} className="group py-1">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 font-semibold text-zinc-100 marker:content-none">
+                  <span><span className="font-display mr-3 text-safety">{String(index + 1).padStart(2, "0")}</span>{faq.question}</span>
+                  <span aria-hidden="true" className="font-display text-2xl text-safety transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p className="max-w-[64ch] pb-6 pl-9 leading-relaxed text-zinc-400">{faq.answer}</p>
+              </details>
             ))}
           </div>
         </div>

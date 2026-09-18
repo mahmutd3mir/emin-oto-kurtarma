@@ -97,10 +97,19 @@ function SehirDisiPage() {
       <div className="hazard-stripe h-2 w-full" />
 
       <header className="border-b border-zinc-800/60 bg-zinc-950/50 py-6">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6">
-          <Link to="/" className="font-display text-2xl font-semibold tracking-tight uppercase">
-            Emin Oto Kurtarma
-          </Link>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-6">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <Link to="/" className="font-display text-2xl font-semibold tracking-tight uppercase">
+              Emin Oto Kurtarma
+            </Link>
+            <nav aria-label="Hizmet sayfaları" className="flex flex-wrap gap-4 text-sm font-semibold text-zinc-400">
+              <Link to="/" hash="hizmetler" className="hover:text-safety">Hizmetler</Link>
+              <Link to="/sehir-ici-cekici" className="hover:text-safety">Şehir İçi</Link>
+              <span className="text-safety">Şehirler Arası</span>
+              <Link to="/" hash="sss" className="hover:text-safety">SSS</Link>
+              <Link to="/" hash="iletisim" className="hover:text-safety">İletişim</Link>
+            </nav>
+          </div>
           <a
             href={PHONE_TEL}
             className="font-display text-2xl font-bold tabular-nums text-safety hover:text-zinc-100"
