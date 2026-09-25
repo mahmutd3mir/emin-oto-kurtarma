@@ -1,10 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import heroTruck from "@/assets/hero-cekici.png";
-import img1 from "@/assets/cekici-1.jpg.asset.json";
-import img5 from "@/assets/cekici-5.jpg.asset.json";
-import img12 from "@/assets/cekici-12.jpg.asset.json";
-import img15 from "@/assets/cekici-15.jpg.asset.json";
+import img1 from "@/assets/cekici-1.jpg";
+import img5 from "@/assets/cekici-5.jpg";
+import img12 from "@/assets/cekici-12.jpg";
+import img15 from "@/assets/cekici-15.jpg";
 
 const PHONE_DISPLAY = "0530 432 48 61";
 const PHONE_TEL = "tel:+905304324861";
@@ -95,10 +95,10 @@ const bullets = [
 ];
 
 const photos = [
-  { src: img1.url, alt: "Batman merkezde çekici ile araç yükleme" },
-  { src: img5.url, alt: "Batman sanayi sitesinde çekici ile araç teslimi" },
-  { src: img12.url, alt: "Kırmızı sedan aracın şehir içi çekici ile taşınması" },
-  { src: img15.url, alt: "Gece Batman merkez acil çekici hizmeti" },
+  { src: img1, alt: "Batman merkezde çekici ile araç yükleme" },
+  { src: img5, alt: "Batman sanayi sitesinde çekici ile araç teslimi" },
+  { src: img12, alt: "Kırmızı sedan aracın şehir içi çekici ile taşınması" },
+  { src: img15, alt: "Gece Batman merkez acil çekici hizmeti" },
 ];
 
 function SehirIciPage() {

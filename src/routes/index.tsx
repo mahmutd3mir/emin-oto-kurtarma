@@ -1,24 +1,24 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-import img1 from "@/assets/cekici-1.jpg.asset.json";
-import img2 from "@/assets/cekici-2.jpg.asset.json";
-import img3 from "@/assets/cekici-3.jpg.asset.json";
-import img4 from "@/assets/cekici-4.jpg.asset.json";
-import img5 from "@/assets/cekici-5.jpg.asset.json";
-import img6 from "@/assets/cekici-6.jpg.asset.json";
-import img7 from "@/assets/cekici-7.jpg.asset.json";
-import img8 from "@/assets/cekici-8.jpg.asset.json";
-import img9 from "@/assets/cekici-9.jpg.asset.json";
-import img10 from "@/assets/cekici-10.jpg.asset.json";
-import img11 from "@/assets/cekici-11.jpg.asset.json";
-import img12 from "@/assets/cekici-12.jpg.asset.json";
-import img13 from "@/assets/cekici-13.jpg.asset.json";
-import img14 from "@/assets/cekici-14.jpg.asset.json";
-import img15 from "@/assets/cekici-15.jpg.asset.json";
-import img16 from "@/assets/cekici-16.jpg.asset.json";
-import img17 from "@/assets/cekici-17.jpg.asset.json";
-import img18 from "@/assets/cekici-18.jpg.asset.json";
-import img19 from "@/assets/cekici-19.jpg.asset.json";
+import img1 from "@/assets/cekici-1.jpg";
+import img2 from "@/assets/cekici-2.jpg";
+import img3 from "@/assets/cekici-3.jpg";
+import img4 from "@/assets/cekici-4.jpg";
+import img5 from "@/assets/cekici-5.jpg";
+import img6 from "@/assets/cekici-6.jpg";
+import img7 from "@/assets/cekici-7.jpg";
+import img8 from "@/assets/cekici-8.jpg";
+import img9 from "@/assets/cekici-9.jpg";
+import img10 from "@/assets/cekici-10.jpg";
+import img11 from "@/assets/cekici-11.jpg";
+import img12 from "@/assets/cekici-12.jpg";
+import img13 from "@/assets/cekici-13.jpg";
+import img14 from "@/assets/cekici-14.jpg";
+import img15 from "@/assets/cekici-15.jpg";
+import img16 from "@/assets/cekici-16.jpg";
+import img17 from "@/assets/cekici-17.jpg";
+import img18 from "@/assets/cekici-18.jpg";
+import img19 from "@/assets/cekici-19.jpg";
 
 const PHONE_DISPLAY = "0530 432 48 61";
 const PHONE_TEL = "tel:+905304324861";
@@ -30,25 +30,25 @@ const DESCRIPTION =
   "Batman çekici ve oto kurtarma hizmeti. Şehir içi ve şehirler arası araç çekme, 7/24 acil yol yardım. Hemen ara: 0530 432 48 61.";
 
 const gallery = [
-  { src: img1.url, alt: "Emin Oto Kurtarma çekicisi gün batımında araç taşıyor" },
-  { src: img2.url, alt: "Batman çevre yolunda çekici ile araç kurtarma" },
-  { src: img3.url, alt: "Kar altında Batman oto kurtarma hizmeti" },
-  { src: img4.url, alt: "Çekici üzerinde 4x4 pick-up aracın taşınması" },
-  { src: img5.url, alt: "Sanayi bölgesinde çekici ile otomobil teslimi" },
-  { src: img6.url, alt: "Kar fırtınasında şehirler arası araç nakliyesi" },
-  { src: img7.url, alt: "Kazalı otomobilin çekici ile taşınması" },
-  { src: img8.url, alt: "Emin Oto Kurtarma çekicisi hafif ticari araç taşıyor" },
-  { src: img9.url, alt: "Minibüsün çekici ile oto servise nakli" },
-  { src: img10.url, alt: "Yeni model SUV aracın güvenli çekici transferi" },
-  { src: img11.url, alt: "Batman çevre yolunda 4x4 pick-up kurtarma" },
-  { src: img12.url, alt: "Kırmızı sedan aracın Batman sanayi sitesine taşınması" },
-  { src: img13.url, alt: "Hafif ticari kamyonetin çekici ile nakliyesi" },
-  { src: img14.url, alt: "Karlı havada Batman oto kurtarma hizmeti" },
-  { src: img15.url, alt: "Gece acil çekici hizmeti Batman merkez" },
-  { src: img16.url, alt: "Emin Oto Kurtarma çekicisi sedan araç taşıyor" },
-  { src: img17.url, alt: "Diyarbakır yolunda minibüs taşıma hizmeti" },
-  { src: img18.url, alt: "Yağmurlu havada pick-up kurtarma Batman" },
-  { src: img19.url, alt: "Hasarlı sedan aracın oto servise çekilmesi" },
+  { src: img1, alt: "Emin Oto Kurtarma çekicisi gün batımında araç taşıyor" },
+  { src: img2, alt: "Batman çevre yolunda çekici ile araç kurtarma" },
+  { src: img3, alt: "Kar altında Batman oto kurtarma hizmeti" },
+  { src: img4, alt: "Çekici üzerinde 4x4 pick-up aracın taşınması" },
+  { src: img5, alt: "Sanayi bölgesinde çekici ile otomobil teslimi" },
+  { src: img6, alt: "Kar fırtınasında şehirler arası araç nakliyesi" },
+  { src: img7, alt: "Kazalı otomobilin çekici ile taşınması" },
+  { src: img8, alt: "Emin Oto Kurtarma çekicisi hafif ticari araç taşıyor" },
+  { src: img9, alt: "Minibüsün çekici ile oto servise nakli" },
+  { src: img10, alt: "Yeni model SUV aracın güvenli çekici transferi" },
+  { src: img11, alt: "Batman çevre yolunda 4x4 pick-up kurtarma" },
+  { src: img12, alt: "Kırmızı sedan aracın Batman sanayi sitesine taşınması" },
+  { src: img13, alt: "Hafif ticari kamyonetin çekici ile nakliyesi" },
+  { src: img14, alt: "Karlı havada Batman oto kurtarma hizmeti" },
+  { src: img15, alt: "Gece acil çekici hizmeti Batman merkez" },
+  { src: img16, alt: "Emin Oto Kurtarma çekicisi sedan araç taşıyor" },
+  { src: img17, alt: "Diyarbakır yolunda minibüs taşıma hizmeti" },
+  { src: img18, alt: "Yağmurlu havada pick-up kurtarma Batman" },
+  { src: img19, alt: "Hasarlı sedan aracın oto servise çekilmesi" },
 ];
 
 const faqs = [

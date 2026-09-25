@@ -1,10 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import heroTruck from "@/assets/hero-cekici.png";
-import img6 from "@/assets/cekici-6.jpg.asset.json";
-import img10 from "@/assets/cekici-10.jpg.asset.json";
-import img13 from "@/assets/cekici-13.jpg.asset.json";
-import img17 from "@/assets/cekici-17.jpg.asset.json";
+import img6 from "@/assets/cekici-6.jpg";
+import img10 from "@/assets/cekici-10.jpg";
+import img13 from "@/assets/cekici-13.jpg";
+import img17 from "@/assets/cekici-17.jpg";
 
 const PHONE_DISPLAY = "0530 432 48 61";
 const PHONE_TEL = "tel:+905304324861";
@@ -85,10 +85,10 @@ const routes = [
 ];
 
 const photos = [
-  { src: img6.url, alt: "Kar fırtınasında şehirler arası araç nakliyesi" },
-  { src: img10.url, alt: "Yeni model SUV aracın uzun yol çekici transferi" },
-  { src: img13.url, alt: "Hafif ticari kamyonetin şehirler arası nakliyesi" },
-  { src: img17.url, alt: "Diyarbakır yolunda minibüs taşıma hizmeti" },
+  { src: img6, alt: "Kar fırtınasında şehirler arası araç nakliyesi" },
+  { src: img10, alt: "Yeni model SUV aracın uzun yol çekici transferi" },
+  { src: img13, alt: "Hafif ticari kamyonetin şehirler arası nakliyesi" },
+  { src: img17, alt: "Diyarbakır yolunda minibüs taşıma hizmeti" },
 ];
 
 function SehirDisiPage() {
