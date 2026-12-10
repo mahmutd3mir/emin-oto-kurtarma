@@ -1,24 +1,29 @@
-# Emin Oto Kurtarma
+# 🚗 Batman Emin Oto Kurtarma - Kurumsal Web Sitesi
 
-şimdi seinle bir webiste yapıcaz bu website bir çekici firması için olacak ismi emin oto kurtarma bu adamın arabası var çekicilik yapıyor arabalrı çekiyor sehir içi şehir dışı olarak,  site için whatsapp yönlendirmesi olacak  telefon numarası buradan iletişimer geçilecek 05304324861 site  seo uyumlu olsun bir adam googleya batman çekici yada batman oto kurtama yazınca bu sitenin öne çıkmasını istiyorum bide ben daha sonra bu projeyi githuba yükleyip daha sonra vercelle yayınlayacağım oradan kendi domainimi bağlayacağım bunlara dikkat et website çekici bir website olsun insanın dikkatini çeksin ben sana fotoğraflar atacam onalıda eklersin fotoğraf bölümü bide bi açıklama bölümü yaparsın güzel bir website olsun
+Batman ve çevresinde 7/24 oto kurtarma, çekici ve yol yardım hizmeti veren **Emin Oto Kurtarma** için tasarlanıp yayına alınmış kurumsal web projesi.
 
-This project was built with [Lovable](https://lovable.dev).
+🔗 **Canlı Site:** [batmaneminotokurtarma.online](https://batmaneminotokurtarma.online)
 
-## Build with Lovable
+---
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/cbdbeac5-5ff4-4628-95f8-0ca892712978).
+## ✨ Öne Çıkan Özellikler
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+* **Acil Durum Odaklı Hızlı İletişim:** Yolda kalan kullanıcıların vakit kaybetmeden tek tıkla telefon araması yapabilmesi ve WhatsApp üzerinden hızlıca konum/destek talebi iletebilmesi.
+* **Mobil Uyumlu (Responsive) Arayüz:** Telefon, tablet ve masaüstü cihazların tamamında hızlı açılan ve sorunsuz çalışan yapı.
+* **Yerel SEO Optimizasyonu:** Bölgesel aramalarda (Batman oto kurtarma, Batman çekici vb.) görünürlüğü artırmaya yönelik semantik HTML ve meta etiket kurgusu.
+* **Hizmet ve Bölge Tanıtımı:** Sunulan yol yardım hizmetlerinin ve hizmet verilen bölgelerin net, anlaşılır sunumu.
 
-## Development
+---
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 🛠️ Kullanılan Teknolojiler ve Yayın Süreci
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+* **Arayüz & Geliştirme:** Modern Web Teknolojileri (HTML5, CSS3, JavaScript)
+* **Versiyon Kontrolü:** Git & GitHub
+* **Yayın & Barındırma:** Canlı alan adı (`batmaneminotokurtarma.online`) entegrasyonu ile yayına alınmıştır.
+
+---
+
+## 👨‍💻 Geliştirici
+
+**Mahmut Demir**
+* GitHub: [@mahmutd3mir](https://github.com/mahmutd3mir)
